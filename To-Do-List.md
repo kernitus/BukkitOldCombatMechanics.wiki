@@ -10,6 +10,7 @@ Here is the to do list for this plugin:
 * Disable shields
     * Have sword right click protect make a shield appear
     * Stop axes from being able to break shields
+* Disable off-hand
 
 **COMPLETED**
 
