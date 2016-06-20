@@ -4,9 +4,8 @@ Here is the to do list for this plugin:
 
 * Regen speed like in pre-1.9
 * Simple API accessible for controlling attack speed
-* Setting tool damage as in pre-1.9
 * Setting armour strength values to pre-1.9
-* Removing special sword area of effect attack
+* Removing sword sweep attack
 * Disable shields
     * Have sword right click protect make a shield appear
     * Stop axes from being able to break shields
@@ -17,3 +16,4 @@ Here is the to do list for this plugin:
 * Master toggle
 * Per-world config
 * Disabling player collisions (as in pre-1.9)
+* Setting tool damage as in pre-1.9
