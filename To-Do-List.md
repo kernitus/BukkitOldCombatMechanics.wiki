@@ -13,6 +13,7 @@ Here is the to do list for this plugin:
 
 **COMPLETED**
 
+* Remove weapon cooldown
 * Master toggle
 * Per-world config
 * Disabling player collisions (as in pre-1.9)
