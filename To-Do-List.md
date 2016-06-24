@@ -3,7 +3,6 @@ Here is the to do list for this plugin:
 **UNFINISHED**
 
 * Make fishing rods knockback and damage like in pre-1.9
-* Regen speed like in pre-1.9 (for golden apples)
 * Simple API accessible for controlling attack speed
 * Setting armour strength values to pre-1.9
 * Disable shields
