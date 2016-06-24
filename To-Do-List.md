@@ -19,3 +19,5 @@ Here is the to do list for this plugin:
 * Disabling player collisions (as in pre-1.9)
 * Setting tool damage as in pre-1.9
 * Disable sword sweep attack
+* Enchanted golden apple crafting
+* Enchanted golden/normal golden apple potion effects as in pre-1.0
