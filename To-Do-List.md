@@ -9,6 +9,7 @@ Here is the to do list for this plugin:
     * Stop axes from being able to break shields
 * Disable off-hand
 * Make brewing stands work like in pre-1.9
+* Make players regenerate like in pre-1.9
 
 **COMPLETED**
 
