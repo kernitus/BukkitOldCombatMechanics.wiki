@@ -2,13 +2,11 @@ Here is the to do list for this plugin:
 
 **UNFINISHED**
 
-* Simple API accessible for controlling attack speed
-* Setting armour strength values to pre-1.9
-* Disable shields
-    * Have sword right click protect make a shield appear
-    * Stop axes from being able to break shields
-* Disable off-hand
+* Stop axes from being able to break shields
+* Have arrows not be stopped by shields
 * Make brewing stands work like in pre-1.9
+* Disable off-hand
+* Simple API accessible for controlling attack speed
 
 **COMPLETED**
 
@@ -20,3 +18,5 @@ Here is the to do list for this plugin:
 * Enchanted golden apple crafting & enchanted golden/normal golden apple potion effects as in pre-1.9
 * Fishing rods knockback and damage like in pre-1.9
 * Make players regenerate like in pre-1.9
+* Give players a shield while they right click with a sword
+* Have armour be as strong as in pre-1.9
