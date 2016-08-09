@@ -4,6 +4,7 @@ Here is the to do list for this plugin:
 
 * Stop axes from being able to break shields
 * Have arrows not be stopped by shields
+* Option to disable shield crafting
 * Make brewing stands work like in pre-1.9
 * Disable off-hand
 * Simple API accessible for controlling attack speed
