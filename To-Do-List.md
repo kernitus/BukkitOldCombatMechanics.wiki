@@ -5,7 +5,6 @@ Here is the to do list for this plugin:
 * Disable off-hand
 * Stop axes from being able to break shields
 * Have arrows not be stopped by shields
-* Option to disable shield crafting
 * Make brewing stands work like in pre-1.9
 
 **COMPLETED**
@@ -20,3 +19,4 @@ Here is the to do list for this plugin:
 * Make players regenerate like in pre-1.9
 * Give players a shield while they right click with a sword
 * Have armour be as strong as in pre-1.9
+* Option to disable shield crafting
