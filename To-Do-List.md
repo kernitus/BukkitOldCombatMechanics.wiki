@@ -2,10 +2,10 @@ Here is the to do list for this plugin:
 
 **UNFINISHED**
 
-* Disable off-hand
 * Stop axes from being able to break shields
 * Have arrows not be stopped by shields
-* Make brewing stands work like in pre-1.9
+* Block new arrow types
+* Remove enderpearl cooldown
 
 **COMPLETED**
 
@@ -20,3 +20,6 @@ Here is the to do list for this plugin:
 * Give players a shield while they right click with a sword
 * Have armour be as strong as in pre-1.9
 * Option to disable shield crafting
+* Disable off-hand
+* Make brewing stands work like in pre-1.9
+* Stop usage of elytra
