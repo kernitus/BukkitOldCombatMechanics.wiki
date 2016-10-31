@@ -6,6 +6,7 @@ Here is the to do list for this plugin:
 * Have arrows not be stopped by shields
 * Block new arrow types
 * Remove enderpearl cooldown
+* Critical damage: allow sprinting (& old bow system)
 
 **COMPLETED**
 
