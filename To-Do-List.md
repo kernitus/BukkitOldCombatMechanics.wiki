@@ -2,6 +2,7 @@ Here is the to do list for this plugin:
 
 **UNFINISHED**
 
+* Bypass permission
 * Stop axes from being able to break shields
 * Have arrows not be stopped by shields
 * Block new arrow types
