@@ -3,6 +3,7 @@ Here is the to do list for this plugin:
 **UNFINISHED**
 
 * Bypass permission
+* Make shields block 1/2 a heart instead of reduce damage to 33%
 * Stop axes from being able to break shields
 * Have arrows not be stopped by shields
 * Block new arrow types
