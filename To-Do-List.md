@@ -9,6 +9,7 @@ Here is the to do list for this plugin:
 * Block new arrow types
 * Remove enderpearl cooldown
 * Critical damage: allow sprinting (& old bow system)
+* Commands to edit config in-game
 
 **COMPLETED**
 
