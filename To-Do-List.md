@@ -3,9 +3,8 @@ Here is the to do list for this plugin:
 **UNFINISHED**
 
 * Bypass permission
-* Make shields block 1/2 a heart instead of reduce damage to 33%
+
 * Stop axes from being able to break shields
-* Have arrows not be stopped by shields
 * Block new arrow types
 * Remove enderpearl cooldown
 * Critical damage: allow sprinting (& old bow system)
@@ -27,3 +26,5 @@ Here is the to do list for this plugin:
 * Disable off-hand
 * Make brewing stands work like in pre-1.9
 * Stop usage of elytra
+* Make shields block 1/2 a heart instead of reduce damage to 33%
+* Have arrows not be stopped by shields
