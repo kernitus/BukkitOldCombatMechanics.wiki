@@ -11,6 +11,8 @@ Here is the to do list for this plugin:
 * Remove enderpearl cooldown
 * Critical damage: allow sprinting (& old bow system)
 * Old TNT Mechanics (1.7)
+* Configurable attack frequency
+* Old potion effects (poison I & II, regen, strength, weakness)
 * Commands to edit config in-game
 
 **COMPLETED**
