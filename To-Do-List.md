@@ -6,8 +6,6 @@ Here is the to do list for this plugin:
 * Stop axes from being able to break shields
 * BOWS & ARROWS:
   * Block new arrow types
-  * Disable random projectile trajectories
-  * Disable bow boosting
 * Remove enderpearl cooldown
 * Critical damage: allow sprinting (& old bow system)
 * Old TNT Mechanics (1.7)
@@ -33,3 +31,5 @@ Here is the to do list for this plugin:
 * Stop usage of elytra
 * Make shields block 1/2 a heart instead of reduce damage to 33%
 * Have arrows not be stopped by shields
+* Disable random projectile trajectories
+* Disable bow boosting
