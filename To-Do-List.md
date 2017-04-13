@@ -2,6 +2,7 @@ Here is the to do list for this plugin:
 
 **UNFINISHED**
 
+* Re-add snowball & egg knockback
 * Bypass permission
 * Stop axes from being able to break shields
 * BOWS & ARROWS:
