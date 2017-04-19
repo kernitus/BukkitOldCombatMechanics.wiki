@@ -2,7 +2,7 @@ Here is the to do list for this plugin:
 
 **UNFINISHED**
 
-* Re-add snowball & egg knockback
+* Disable lapis in enchanting tables
 * Bypass permission
 * Stop axes from being able to break shields
 * BOWS & ARROWS:
@@ -34,3 +34,4 @@ Here is the to do list for this plugin:
 * Have arrows not be stopped by shields
 * Disable random projectile trajectories
 * Disable bow boosting
+* Re-add snowball, egg & enderpearl knockback
