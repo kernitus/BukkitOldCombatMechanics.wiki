@@ -2,7 +2,6 @@ Here is the to do list for this plugin:
 
 **UNFINISHED**
 
-* Disable lapis in enchanting tables
 * Bypass permission
 * Stop axes from being able to break shields
 * BOWS & ARROWS:
@@ -29,6 +28,7 @@ Here is the to do list for this plugin:
 * Option to disable shield crafting
 * Disable off-hand (with white/blacklist)
 * Make brewing stands work like in pre-1.9
+* Automatically add lapis in enchanting tables
 * Stop usage of elytra
 * Make shields block 1/2 a heart instead of reduce damage to 33%
 * Have arrows not be stopped by shields
