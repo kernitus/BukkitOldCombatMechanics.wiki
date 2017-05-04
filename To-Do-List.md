@@ -15,19 +15,20 @@ Here is the to do list for this plugin:
 
 **COMPLETED**
 
+* Master & per-world toggle for each module
 * Remove weapon cooldown
-* Master toggle & per-world toggle for each module (feature)
-* Disabling player collisions (as in pre-1.9)
+* Disable player collisions
 * Setting tool damage as in pre-1.9 (customisable)
 * Disable sword sweep attack
-* Enchanted golden apple crafting & enchanted golden/normal golden apple potion effects as in pre-1.9 (& customisable effects)
+* Enchanted golden apple crafting
+* Customisable enchanted & golden apple potion effects
 * Fishing rods knockback and damage like in pre-1.9 (customisable)
-* Make players regenerate like in pre-1.9 & with correct exhaustion (fully customisable)
+* Make players regenerate like in pre-1.9 & with correct exhaustion (customisable)
 * Give players a shield while they right click with a sword
-* Have armour be as strong as in pre-1.9 (fully customisable)
+* Have armour be as strong as in pre-1.9 (customisable)
 * Option to disable shield crafting
 * Disable off-hand (with white/blacklist)
-* Make brewing stands work like in pre-1.9
+* Automatically add blaze powder to brewing stands
 * Automatically add lapis in enchanting tables
 * Stop usage of elytra
 * Make shields block 1/2 a heart instead of reduce damage to 33%
