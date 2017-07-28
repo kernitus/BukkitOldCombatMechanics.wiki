@@ -6,4 +6,4 @@ If you are having an issue with OCM or a suggestion you can create new ticket [h
 * Copy of your config.yml (e.g. using [Pastebin](https://pastebin.com/))
 * Copy of full console error, if any (e.g. using [Pastebin](https://pastebin.com/))
 
-**If submitting a suggestion select the "enhancement" tag so we know immediately**
+**If submitting a suggestion add [Enhancement] to the start of the title so we know immediately**
