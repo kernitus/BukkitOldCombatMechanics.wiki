@@ -6,11 +6,10 @@ Here is the to do list for this plugin:
 * Stop axes from being able to break shields
 * BOWS & ARROWS:
   * Block new arrow types
-* Remove enderpearl cooldown
 * Critical damage: allow sprinting (& old bow system)
 * Old TNT Mechanics (1.7)
 * Configurable attack frequency
-* Old potion effects (poison I & II, regen, strength, weakness)
+
 * Commands to edit config in-game
 
 **COMPLETED**
@@ -36,3 +35,5 @@ Here is the to do list for this plugin:
 * Disable random projectile trajectories
 * Disable bow boosting
 * Re-add snowball, egg & enderpearl knockback
+* Old potion effects (poison I & II, regen, strength, weakness)
+* Remove enderpearl cooldown
