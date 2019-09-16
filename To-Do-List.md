@@ -3,7 +3,6 @@ Here is the to do list for this plugin:
 **UNFINISHED**
 
 * Bypass permission
-* Stop axes from being able to break shields
 * BOWS & ARROWS:
   * Block new arrow types
 * Critical damage: allow sprinting (& old bow system)
