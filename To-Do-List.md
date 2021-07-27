@@ -5,10 +5,6 @@ Here is the to do list for this plugin:
 * Bypass permission
 * BOWS & ARROWS:
   * Block new arrow types
-* Critical damage: allow sprinting (& old bow system)
-* Old TNT Mechanics (1.7)
-* Configurable attack frequency
-
 * Commands to edit config in-game
 
 **COMPLETED**
