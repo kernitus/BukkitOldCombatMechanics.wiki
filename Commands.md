@@ -1,3 +1,5 @@
+Square brackets mean optional arguments, diamond brackets mean required arguments. Slashes in the brackets mean to pick one of the options.
+
 | Command | Description |
 |--------------|------------|
 | `/ocm` | Shows current OCM version and checks for updates (if enabled) |
