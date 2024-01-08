@@ -2,10 +2,9 @@
 |--------------|------------|
 |`oldcombatmechanics.commands` | Allows usage of OCM's commands
 |`oldcombatmechanics.notify` | Allows player to be notified of new updates
-|`oldcombatmechanics.toggle` | Allows player to use `/ocm toggle` to enable/disable cooldown for themselves
-|`oldcombatmechanics.enable` | Allows player to use `/ocm enable` to enable cooldown for server or world
-|`oldcombatmechanics.disable` | Allows player to use `/ocm disable` to disable cooldown for server or world
-|`oldcombatmechanics.test` | Allows player to run in-game automated damage tests with `/ocm test`
+|`oldcombatmechanics.mode` | Allows player to use `/ocm mode` to check their own modeset
+|`oldcombatmechanics.mode.own` | Allows player to use `/ocm mode` to change their own modeset
+|`oldcombatmechanics.mode.others` | Allows player to use `/ocm mode` to change other players' modeset
 |`oldcombatmechanics.nolapis` | Allows player to have lapis auto-added to their enchantment tables
 |`oldcombatmechanics.swordblock` | Allows player to block with their sword
 
